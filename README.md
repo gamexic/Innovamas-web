@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Web pública de Innova Mas (innovamascorp.com)
 
-# Run and deploy your AI Studio app
+**Este repositorio ya no es la web que está en línea.** Desde diciembre de 2026, innovamascorp.com la sirve el **aula virtual**, en el mismo servidor (Contabo), y se edita desde **Aula › Página web**.
 
-This contains everything you need to run your app locally.
+| Qué | Dónde |
+|---|---|
+| Código real de la web (el que corre en el servidor) | Repositorio **gamexic/Innovamas** (el del aula), carpetas `src/app/sitio`, `src/components/sitio` y `src/lib/site` |
+| Textos, fotos, ciclos, sedes y precios | Se cambian en **aula.innovamascorp.com › Página web**. Se guardan en la base de datos del aula, no en código |
+| Cómo funciona, puesta en marcha y vuelta atrás | `codigo-de-la-web/docs/PAGINA-WEB.md` |
 
-View your app in AI Studio: https://ai.studio/apps/9a4cc2e4-1f03-404b-8983-a0c3ca399f5e
+## Qué hay en esta carpeta
 
-## Run Locally
+`codigo-de-la-web/` es una **copia de consulta** del código de la web tal como está en el servidor el **14 de diciembre de 2026** (versión `5f3bb0d` del aula). No se puede ejecutar sola: necesita el resto del aula (base de datos, inicio de sesión, almacenamiento). Para cambiar la web, cambia el repositorio del aula.
 
-**Prerequisites:**  Node.js
+- `src/app/sitio/`: las páginas (inicio, ciclos, sedes, nosotros, recursos, contacto, robots y sitemap).
+- `src/components/sitio/`: menú, pie, carrusel, testimonios, formulario de WhatsApp.
+- `src/lib/site/`: contenido por defecto, validación, fotos y videos.
+- `src/components/aula/site-editor/` y `src/app/(aula)/admin/pagina-web/`: el editor «Página web» del aula.
+- `src/proxy.ts`: hace que innovamascorp.com muestre la web y aula.innovamascorp.com muestre el aula.
+- `prisma-modelos-web.prisma`: las dos tablas donde se guarda el contenido y su historial.
 
+## La web anterior
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+La versión anterior (Vite + React, hecha con Google AI Studio y publicada en un Worker de Cloudflare) sigue completa en el historial de este repositorio y en la etiqueta **`web-antigua-vite`**. Para verla: `git checkout web-antigua-vite`.
