@@ -21,4 +21,4 @@
 
 ## La web anterior
 
-La versión anterior (Vite + React, hecha con Google AI Studio y publicada en un Worker de Cloudflare) sigue completa en el historial de este repositorio y en la etiqueta **`web-antigua-vite`**. Para verla: `git checkout web-antigua-vite`.
+La versión anterior (Vite + React, hecha con Google AI Studio y publicada en un Worker de Cloudflare) sigue completa en el historial de este repositorio y en la rama **`web-antigua-vite`**. Para verla: `git checkout web-antigua-vite`.
