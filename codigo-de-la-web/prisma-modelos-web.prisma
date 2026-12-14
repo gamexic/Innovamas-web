@@ -1,0 +1,19 @@
+model SiteContent {
+  id          String   @id @default("default")
+  data        Json
+  version     Int      @default(1)
+  updatedById String?
+  updatedAt   DateTime @default(now()) @updatedAt
+}
+
+// Historial de versiones publicadas de la web (se conservan las últimas 30).
+model SiteContentRevision {
+  id          String   @id @default(cuid())
+  data        Json
+  version     Int
+  summary     String?
+  createdById String?
+  createdAt   DateTime @default(now())
+
+  @@index([createdAt])
+}
